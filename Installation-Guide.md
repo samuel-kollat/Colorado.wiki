@@ -4,5 +4,5 @@ This application is only GUI part of Nevada Project. To be able to fully leverag
 
 ## Build
 
-* Edit connectionStrings in Web.config to match your database credentials.
+* Edit _connectionStrings_ in Web.config to match your database credentials.
 * Open project in Visual Studio (MVC 5 compatible) and simply run it in IIS (Express). Or deploy it to another server.
